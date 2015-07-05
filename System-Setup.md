@@ -63,7 +63,7 @@
 
 `cd $GOPATH/src/github.com/tag1consulting/pipeviz`
 
-`pipeviz`
+`pipeviz -b`
 
 # In a new shell, get feed in messages
 
