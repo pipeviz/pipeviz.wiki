@@ -1,10 +1,20 @@
 # Setup on a fresh installation of Debian
 
+## Minimal Debian Install
+
+`apt-get update`
+
+`apt-get install vim sudo`
+
+`adduser demo`
+`adduser demo sudo`
+`su -l demo`
+
 ## Get tools
 
-`sudo apt-get update`
+`sudo apt-get install wget git vim sudo`
 
-`sudo apt-get install wget git vim`
+`
 
 ## Install Golang
 
