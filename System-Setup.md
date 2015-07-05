@@ -22,14 +22,12 @@
 
 `sudo tar -C /usr/local -xzf go1.4.2.linux-amd64.tar.gz`
 
-# As root:
-
 ## Setup the Gopath
-`echo 'export PATH=$PATH:/usr/local/go/bin' >> /etc/profile`
+`echo 'export PATH=$PATH:/usr/local/go/bin' >> ~/.bashrc`
 
 `source /etc/profile `
 
-`echo 'export GOPATH="/home/melissa/go"'  >> ~/.bashrc`
+`echo 'export GOPATH="$HOME/go"'  >> ~/.bashrc`
 
 `echo 'export PATH="$PATH:$GOPATH/bin"'  >> ~/.bashrc`
 
