@@ -25,8 +25,6 @@
 ## Setup the Gopath
 `echo 'export PATH=$PATH:/usr/local/go/bin' >> ~/.bashrc`
 
-`source /etc/profile `
-
 `echo 'export GOPATH="$HOME/go"'  >> ~/.bashrc`
 
 `echo 'export PATH="$PATH:$GOPATH/bin"'  >> ~/.bashrc`
