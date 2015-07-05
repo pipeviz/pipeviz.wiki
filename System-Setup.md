@@ -2,9 +2,9 @@
 
 ## Get tools
 
-`apt-get update`
+`sudo apt-get update`
 
-`apt-get install wget git`
+`sudo apt-get install wget git`
 
 ## Install Golang
 
