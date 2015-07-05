@@ -14,7 +14,7 @@
 
 ## Get tools
 
-`sudo apt-get install wget git vim`
+`sudo apt-get install wget git vim make`
 
 ## Install Golang
 
