@@ -4,7 +4,7 @@
 
 `sudo apt-get update`
 
-`sudo apt-get install wget git`
+`sudo apt-get install wget git vim`
 
 ## Install Golang
 
