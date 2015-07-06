@@ -72,16 +72,18 @@
 
 # I tried the following in order in a fresh CentOS 7 install and it worked well
 
-`yum install install -y wget git vim make`
-`yum install -y epel-release`
+`yum install install -y wget git vim make epel-release`
+
 `yum install -y nodejs npm`
 
 `npm install -g bower`
 
 `wget https://storage.googleapis.com/golang/go1.4.2.linux-amd64.tar.gz`
+
 `tar -C /usr/local -xzf go1.4.2.linux-amd64.tar.gz`
 
 `adduser demo`
+## Change to a non-privileged user
 `su -l demo`
 
 `echo 'export PATH=$PATH:/usr/local/go/bin' >> ~/.bashrc`
