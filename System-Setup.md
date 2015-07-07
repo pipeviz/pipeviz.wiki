@@ -7,7 +7,8 @@ These aren't specific to Go or Pipeviz; they're common tools that aren't include
 
 `apt-get install vim sudo wget`
 
-## Add a user so Pipeviz can run as something other than root
+## Add a user 
+Adding a user so Pipeviz can run as something other than root.
 
 `adduser demo`
 
@@ -19,14 +20,14 @@ These aren't specific to Go or Pipeviz; they're common tools that aren't include
 
 `sudo apt-get install git make`
 
-## Install Golang. 
+## Install Golang
 Full Go installation documentation is available at https://golang.org/doc/install
 
 `wget https://storage.googleapis.com/golang/go1.4.2.linux-amd64.tar.gz`
 
 `sudo tar -C /usr/local -xzf go1.4.2.linux-amd64.tar.gz`
 
-## Setup the Gopath: 
+## Setup the Gopath
 Go requires that your code be organized in a specific way within a workspace. The `gopath` specifies where that workspace is located. See https://golang.org/doc/code.html for a full discussion of how to write code for Go.
 
 `echo 'export PATH=$PATH:/usr/local/go/bin' >> ~/.bashrc`
@@ -53,7 +54,7 @@ Go requires that your code be organized in a specific way within a workspace. Th
 
 `make; make install`
 
-## Get nodejs, npm, and bower
+## Get Pipeviz dependencies
 
 `sudo apt-get install nodejs-legacy npm`
 
@@ -69,7 +70,11 @@ Go requires that your code be organized in a specific way within a workspace. Th
 
 `pipeviz -b`
 
-## In a new shell, feed in messages
+Visit http://localhost:8008
+This initial instance will be blank until it is fed messages
+
+## Feed it messages
+Open a new shell and feed messages to Pipeviz. `pvutil --help` will give you a list flags.
 
 `pvutil fixr $GOPATH/src/github.com/tag1consulting/pipeviz/fixtures/realistic/ -t http://localhost:2309 `
 
