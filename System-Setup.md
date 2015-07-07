@@ -1,10 +1,13 @@
-# Setup on a fresh installation of Debian
+# Setup on a Debian minimal install
 
-## Pre-setup on Debian minimal install
+## Get common system tools
+These aren't specific to Go or Pipeviz; they're common tools that aren't included in the Debian minimal install that these instructions rely on having installed.
 
 `apt-get update`
 
-`apt-get install vim sudo`
+`apt-get install vim sudo wget`
+
+## Add a user so Pipeviz can run as something other than root
 
 `adduser demo`
 
@@ -12,17 +15,20 @@
 
 `su -l demo`
 
-## Get tools
+## Get Pipeviz-specific tools
 
-`sudo apt-get install wget git vim make`
+`sudo apt-get install git make`
 
-## Install Golang
+## Install Golang. 
+Full Go installation documentation is available at https://golang.org/doc/install
 
 `wget https://storage.googleapis.com/golang/go1.4.2.linux-amd64.tar.gz`
 
 `sudo tar -C /usr/local -xzf go1.4.2.linux-amd64.tar.gz`
 
-## Setup the Gopath
+## Setup the Gopath: 
+Go requires that your code be organized in a specific way within a workspace. The `gopath` specifies where that workspace is located. See https://golang.org/doc/code.html for a full discussion of how to write code for Go.
+
 `echo 'export PATH=$PATH:/usr/local/go/bin' >> ~/.bashrc`
 
 `echo 'export GOPATH="$HOME/go"'  >> ~/.bashrc`
@@ -35,7 +41,7 @@
 
 `cd $GOPATH/src`
 
-## Get pipeviz
+## Get Pipeviz
 
 `mkdir -p github.com/tag1consulting`
 
@@ -44,8 +50,6 @@
 `go get -u -f github.com/tag1consulting/pipeviz`
 
 `cd github.com/tag1consulting/pipeviz`
-
-`go build .`
 
 `make; make install`
 
@@ -59,13 +63,13 @@
 
 `bower install`
 
-# Start pipeviz
+## Start pipeviz
 
 `cd $GOPATH/src/github.com/tag1consulting/pipeviz`
 
 `pipeviz -b`
 
-# In a new shell, get feed in messages
+## In a new shell, feed in messages
 
 `pvutil fixr $GOPATH/src/github.com/tag1consulting/pipeviz/fixtures/realistic/ -t http://localhost:2309 `
 
