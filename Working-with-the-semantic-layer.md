@@ -22,3 +22,4 @@ To work on a top-level type (in the validation schema)
  1. create/update resolve*() func
  1. update the Resolve() func if needed to ensure callout is made
  1. update any helpers that may exist based on this type
+1. update `pvc.wrapForJSON()` to add the new case to the switch
