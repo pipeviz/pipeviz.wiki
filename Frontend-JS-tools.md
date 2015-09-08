@@ -10,7 +10,7 @@ The goal is to limit the different components involved in building the final JS 
 Used to handle third party library dependencies as well as provide the scripts to run the production and dev build (through the package.json file).
 
 ## [Browserify](https://www.npmjs.com/package/browserify)
-Provides a way to bundle all the dependencies. It's simple straightforward and it works very well. It's also on top of being the most used npm package.
+Provides a way to bundle all the dependencies. It's simple and straightforward to use and works very well.
 
 ## [UglifyJS](http://lisperator.net/uglifyjs/)
 Not much competition there. Create minified version of the js and corresponding source maps for dev and debugging purposes.
