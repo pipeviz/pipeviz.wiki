@@ -23,7 +23,7 @@ The goal is to have small modules that are the least opinionated possible. Due t
 Simple and discreet modules providing specific capabilities. We use it for routing and UI state management.
 
 ## React
-@TODO sam
+React was originally chosen because it seemed to align philosophically with pipeviz. React is built around immutable state and unidirectional data flow (both central tenets in the pipeviz database design), and building performant, comprehensible systems based on those ideas. Not all applications necessarily fit with this outlook, but pipeviz very much so does; in particular, React will probably make it very easy, and fast, to facilitate the "time travel" mode that we expect will be crucial for many of our visualizations.
 
 ## D3.js
 Proven library for complex visualization. Depending on the kind of viz, we might not need it everywhere.
