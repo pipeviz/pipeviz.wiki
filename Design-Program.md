@@ -1,4 +1,4 @@
-A _design program_ expresses a project's constraints. This document excludes practical (e.g. financial) constraints, but includes others.
+A _design program_ expresses a project's constraints. This document excludes practical (e.g. financial) constraints, but aims to include all others.
 
 ## High-level constraints
 * The project must always consider two user types: those reporting the state of the world (writers) via messages, and those seeing what has been reported (readers).
