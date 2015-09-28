@@ -20,4 +20,4 @@ A _design program_ expresses a project's constraints. This document excludes pra
 * The daemon must contain an embedded semantic logic set with which to interpret messages.
 * The combination of embedded logic and message set must be sufficient to reconstruct the overall state of the data at any message serial identifier.
 * There must be a means of assigning a unique identifier to each possible logic set, and that identifier must be readily available both internally and externally.
-* All messages interpretation must be idempotent.
+* All message interpretation must be idempotent.
