@@ -14,3 +14,10 @@ A _design program_ expresses a project's constraints. This document excludes pra
 * Schemas should change as little as possible, though their interpretation may change.
 * Messages should indicate the producer's identity and sense of time.
 * Above all else, message producers should be written with a a strong understanding of the unique, or semi-unique, identifiers they use.
+
+## Engine constraints
+* Incoming messages must be be assigned a serial identifier and persisted, prior to acknowledging the write, such that a datastore's message set has a strict total order. (The datastore must be serializable)
+* The daemon must contain an embedded semantic logic set with which to interpret messages.
+* The combination of embedded logic and message set must be sufficient to reconstruct the overall state of the data at any message serial identifier.
+* There must be a means of assigning a unique identifier to each possible logic set, and that identifier must be readily available both internally and externally.
+* All messages interpretation must be idempotent.
