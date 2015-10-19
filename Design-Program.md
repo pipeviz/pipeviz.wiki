@@ -10,15 +10,21 @@ A _design program_ expresses a project's constraints. This document excludes pra
 * Message production should be language agnostic.
 * Messages should describe some state that has either been achieved or been observed.
 * Messages should be sent by an actor as close as possible to (ideally, within) the system achieving or observing the state.
-* Messages should conform to a schema. (TBD: in whole? in part? static or dynamic? on failure/non-conformance?)
+* Messages must conform to a schema. (TBD: in whole? in part? static or dynamic? on failure/non-conformance?)
 * Schemas should change as little as possible, though their interpretation may change.
 * Messages should indicate the producer's identity and sense of time.
 * Above all else, message producers should be written with a a strong understanding of the unique or semi-unique identifiers they use.
 
 ## Engine constraints
-* Incoming messages must be assigned a serial identifier and persisted, prior to acknowledging the write, such that a datastore's message set has a strict total order. (The datastore must be serializable)
-* All message interpretation must be idempotent.
-* The engine must include an embedded, immutable semantic system (and corresponding logic set) with which to interpret messages.
-* The combination of embedded logic and message set must be sufficient to reconstruct the overall state of the data at any message serial identifier.
-* There must be a means of assigning a unique identifier to each possible logic set, and that identifier must be readily available both internally and externally.
-* Each atomic element of state in the system must be trackable back to the message identifier that induced it.
+* Each incoming message must receive a serial identifier, and include that identifier in the acknowledgement of the write. (ACID's Atomicity & Durability)
+* The set of assigned and reported serial identifiers must be totally ordered.
+* Any executable (i.e., compiled) instance of the engine must include an embedded, immutable logic set with which to interpret messages.
+ * The logic set must be the sole arbiter for determining valid inputs, and transforming inputs into stored state.
+ * For each possible logic set, it must be possible to deterministically assign a unique identifier.
+ * If there exist two distinct but functionally identical logic sets, it is NOT required that they have the same unique identifier.
+ * This identifier should be available for inclusion in all communications from the engine.
+* The combination of logic set and message set must be sufficient to construct the system state at any serial message identifier.
+* Each datum in the system must be trackable back to the serial message identifier that induced it.
+* For any given initial state `x` and any given message `m`, the logical interpretation of the message `l(x,m)` must always result in the same final state, `z`. So, `l(x,m) = z`. (Idempotence)
+
+## Visualization constraints
