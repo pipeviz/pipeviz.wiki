@@ -17,7 +17,8 @@ A _design program_ expresses a project's constraints. This document excludes pra
 
 ## Engine constraints
 * Incoming messages must be assigned a serial identifier and persisted, prior to acknowledging the write, such that a datastore's message set has a strict total order. (The datastore must be serializable)
-* The daemon must contain an embedded semantic logic set with which to interpret messages.
+* All message interpretation must be idempotent.
+* The engine must include an embedded, immutable semantic system (and corresponding logic set) with which to interpret messages.
 * The combination of embedded logic and message set must be sufficient to reconstruct the overall state of the data at any message serial identifier.
 * There must be a means of assigning a unique identifier to each possible logic set, and that identifier must be readily available both internally and externally.
-* All message interpretation must be idempotent.
+* Each atomic element of state in the system must be trackable back to the message identifier that induced it.
