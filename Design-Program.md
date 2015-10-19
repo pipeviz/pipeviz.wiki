@@ -1,4 +1,4 @@
-A _design program_ expresses a project's constraints. This document excludes practical (e.g. financial) constraints, but aims to include all others.
+A _design program_ expresses a project's constraints and guidelines. This document excludes practical (e.g. financial) constraints, but aims to include all others.
 
 Not all of these constraints are necessarily met right now - but they are the goal.
 
@@ -18,7 +18,7 @@ Not all of these constraints are necessarily met right now - but they are the go
 * Above all else, message producers should be written with a a strong understanding of the unique or semi-unique identifiers they use.
 
 ## Engine constraints
-* Each incoming message must receive a serial identifier, and include that identifier in the acknowledgement of the write. (ACID's Atomicity & Durability)
+* Each incoming message must receive a serial identifier, and include that identifier in the acknowledgement of the write. (Atomicity & Durability of ACID)
 * Within any given running engine, the set of assigned and reported serial identifiers must be totally ordered.
 * Any executable (i.e., compiled) instance of the engine must include an embedded, immutable logic set with which to interpret messages.
  * The logic set must be the sole arbiter for determining valid inputs, and transforming inputs into stored state.
@@ -27,7 +27,8 @@ Not all of these constraints are necessarily met right now - but they are the go
  * This identifier should be available for inclusion in all communications from the engine.
 * The combination of unique logic set and unique message set must be sufficient to construct the system's data state at any serial message identifier.
 * Each datum in the system must be trackable back to the serial message identifier that induced it.
-* Given a particular unique logic set, any given message `m` must always be transformed `t(m)` into the same logic instruction set `l`: `t(m) -> l`.
+* Given a particular unique logic set, the same logical function `t` must always be used to transform a given message `m` into a logic instruction set `l`, and that instruction set must always be the same: `t(m) -> l`.
+ * The transformation `t` is surjective; for a different message `n` where `t` is still the correct function, `t(n) = l` is acceptable.
 * For any given logic instruction set `l` and initial data state `x`, the application of those instructions to the data `l(x)` must be idempotent: `l(l(x)) = l(x)`.
 * The engine must compute a delta for each state change it undergoes.
 * The engine must provide a composable mechanism for read-only querying of its data.
