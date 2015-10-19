@@ -23,8 +23,9 @@ A _design program_ expresses a project's constraints. This document excludes pra
  * For each possible logic set, it must be possible to deterministically assign a unique identifier.
  * If there exist two distinct but functionally identical logic sets, it is NOT required that they have the same unique identifier.
  * This identifier should be available for inclusion in all communications from the engine.
-* The combination of logic set and message set must be sufficient to construct the system state at any serial message identifier.
+* The combination of unique logic set and unique message set must be sufficient to construct the system's data state at any serial message identifier.
 * Each datum in the system must be trackable back to the serial message identifier that induced it.
-* For any given initial state `x` and any given message `m`, the logical interpretation of the message `l(x,m)` must always result in the same final state, `z`. So, `l(x,m) = z`. (Idempotence)
+* Given a particular unique logic set, any given message `m` must always be transformed `t(m)` into the same instruction set `l`: `t(m) = l`.
+* For any given logical instruction set `l` and initial data state `x`, the application of those instructions to the data `l(x)` must be idempotent: `l(l(x)) = l(x)`.
 
 ## Visualization constraints
