@@ -44,6 +44,6 @@ Keep in mind that pipeviz generates considerable logging output, and has no inte
 
 We maintain both a Debian and a Fedora Dockerfile. Unless you're working on a platform-specific message producer, there's no compelling reason to choose one over another.
 
-To set up Docker, see the [Get Started](https://docs.docker.com/mac/started/) link on https://docs.docker.com. Be sure to choose the directions for your operating system; that link goes to OSX instructions.
+To set up Docker, see the [Get Started](https://docs.docker.com/mac/started/) link on https://docs.docker.com. Be sure to choose the directions for your operating system.
 
 Each Pipeviz Dockerfile contains the commands you need in the comments at the top of the file.
