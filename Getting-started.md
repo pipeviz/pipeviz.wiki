@@ -28,7 +28,7 @@ Go's build system requires alignment between import statements and directory str
 Note - if you're planning on hacking on the frontend, then you'll also need to install `npm`.
 
 ### Installation
-We're now ready to install pipeviz:
+We're now ready to install pipeviz. From the root of the repository, simply run:
 
 ```
 make gen && make install
@@ -40,3 +40,10 @@ You're now ready to run `pipeviz`! By default, this will create an `mlog.bolt` f
 
 Keep in mind that pipeviz generates considerable logging output, and has no internal option to daemonize; it leaves that to the caller, for now, so `nohup` and `&` are your friends. For development purposes, it's probably best to just just dedicate a terminal tab/window to it.
 
+## Docker
+
+We maintain both a Debian and a Fedora Dockerfile. Unless you're working on a platform-specific message producer, there's no compelling reason to choose one over another.
+
+To set up Docker, see the [Get Started](https://docs.docker.com/mac/started/) link on https://docs.docker.com. Be sure to choose the directions for your operating system; that link goes to OSX instructions.
+
+Each Pipeviz Dockerfile contains the commands you need in the comments at the top of the file.
