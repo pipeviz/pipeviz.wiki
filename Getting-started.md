@@ -1,6 +1,6 @@
 Welcome - we're thrilled you're interested in contributing to pipeviz! This part of the wiki is dedicated to making contributing a breeze.
 
-Hacking on pipeviz does require understanding how its parts fit together. If you haven't already seen it, or just need a refresher, take a peek at the [architectural overview](High-level architectural overview). The architecture is important, because depending on which area you want to work on - message producers, semantics/daemon, or visualizations - your setup needs and workflow may vary a bit.
+Hacking on pipeviz does require understanding how its parts fit together. If you haven't already seen it, or just need a refresher, take a peek at the [[architectural overview|High-level architectural overview]]. The architecture is important, because depending on which area you want to work on - message producers, semantics/daemon, or visualizations - your setup needs and workflow may vary a bit.
 
 If you're working on message producers or visualizations, you're probably fine to just use Docker. If you're working on semantics or the engine, or don't want to use Docker, then you need to do the full setup yourself. (Don't worry, it's not that bad).
 
@@ -25,7 +25,7 @@ git remote add mine git@github.com:<your username>/pipeviz
 
 Go's build system requires alignment between import statements and directory structures, so you have to colocate your fork with the main repo like this; you can't just clone your fork to anywhere and have it work.
 
-Note - if you're planning on hacking on the frontend, then you'll also need to install `npm`.
+There's a bit more to do if you're [[hacking on the frontend|Frontend-development]] or [[on message producers|Message-producer-development]]. In both cases, though, you'll also need to install pipeviz itself.
 
 ### Installation
 We're now ready to install pipeviz. From the root of the repository, simply run:
