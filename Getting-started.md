@@ -7,7 +7,7 @@ If you're working on message producers or visualizations, you're probably fine t
 ## Full setup
 
 ### Go environment
-The only thing you are certain to need is Go itself, version >= 1.5, and a properly configured Go environment. [These instructions](http://www.golangbootcamp.com/book/get_setup) should get you there; make sure to set `$GOPATH` and add `$GOPATH/bin` to your `$PATH`, as it recommends!
+The only thing you absolutely need is Go itself (version >= 1.5), and a properly configured Go environment. [These instructions](http://www.golangbootcamp.com/book/get_setup) should get you there; make sure to set `$GOPATH` and add `$GOPATH/bin` to your `$PATH`, as it recommends!
 
 With Go in place, you just need to download and install pipeviz. Because your goal is to contribute to pipeviz, we're going to avoid the typical way of getting a Go project (`go get github.com/pipeviz/pipeviz`) as that will clone over HTTPS, and you probably want to use SSH. Here's what to do instead:
 
