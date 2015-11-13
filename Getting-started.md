@@ -40,15 +40,39 @@ This will install three binaries into `$GOPATH/bin`: `pipeviz`, `pvutil`, and `p
 
 ## Frontend Setup
 
+To set up the frontend webapp, clone the repository:
+```
+git clone git@github.com:pipeviz/webapp
+```
 
+If you’re not hacking on visualizations, you’re done. If you are, you should run `npm install` from the root to gather dependencies, and then optionally `npm run build-dev` to set up browserify to automatically regenerate bundles on any filesystem changes.
+
+Note that this setup is uncomplicated right now because the pipeviz daemon still acts as the httpd to serve the frontend app. We plan to break that coupling soon, at which point frontend setup will likely entail running a node.js server.
 
 ## Running Pipeviz
 
-Great - you're now ready to kick off the pipeviz daemon!
+With a pipeviz binary and the javascript from the webapp repository, you’re now ready to start the pipeviz daemon. There are a number of parameters, but only the `--webapp-dir` is absolutely necessary: you must point it to the `public` subdirectory of the webapp repository. If the webapp repository is at /path/to/webapp, this is how you should start pipeviz:
 
-By default, this will create an `mlog.bolt` file in your current working directory. This is the persistent storage for all the messages you send in. If you kill and restart the server, it will reread the messages stored in this file and come right back up to date. If you want to clear out all data and start from scratch, run `rm mlog.bolt`.
+```
+pipeviz --webapp-dir=/path/to/webapp/public
+```
 
-Keep in mind that pipeviz generates considerable logging output, so it's probably best to dedicate a terminal tab/window to it. There is also no internally-implemented daemonization behavior (as is typical for Go apps). That’s up to the caller; if you want a long-running instance, either `screen` or `nohup` and `&` are your friends. This shouldn’t be a concern for development purposes, particularly because pipeviz is *very* careful about data management; you can safely kill a running pipeviz process with great prejudice, then restart it anytime later on and pick up exactly where you left off.
+Keep in mind that pipeviz generates considerable logging output, so it's probably best to dedicate a terminal tab/window to it.
+
+By default, pipeviz will create an `mlog.bolt` file in your current working directory. You can pass `--data-dir` to change the directory where the file is placed:
+
+```
+pipeviz --webapp-dir=/path/to/webapp/public --data-dir=/path/to/datadir
+```
+
+
+The `mlog.bolt` file is the persistent store containing all messages received, in order. If you kill and restart the daemon, it will reread the messages stored in this file and return to the state it was in before you killed it. To clear the log, simply kill the daemon and `rm mlog.bolt`. 
+
+If your development workflow has no need of persistence, you can instruct pipeviz to write the mlog to volatile memory instead:
+
+```
+pipeviz --webapp-dir=/path/to/webapp/public --mlog-storage=memory
+```
 
 ### Docker
 
