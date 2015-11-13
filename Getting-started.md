@@ -2,9 +2,9 @@ Welcome - we're thrilled you're interested in contributing to pipeviz! This part
 
 Hacking on pipeviz does require an understanding how its parts fit together. If you haven't already seen it, or just need a refresher, take a peek at the [[architectural overview|System architecture]]. The architecture is important, because depending on which area you want to work on - message producers, semantics/daemon, or visualizations - your setup needs and workflow will vary.
 
-If you're working on visualizations, you can avoid setting up Go entirely by just using [[precompiled pipeviz binaries|https://github.com/pipeviz/pipeviz/releases]] - just grab the latest. Put those three binaries (`pipeviz`, `pvutil`, `pvproxy`) somewhere handy, then skip down to the [frontend setup](#Frontend Setup) section.
+If you're working on visualizations, you can avoid setting up Go entirely by just using [[precompiled pipeviz binaries|https://github.com/pipeviz/pipeviz/releases]] - just grab the latest. Put those three binaries (`pipeviz`, `pvutil`, `pvproxy`) somewhere handy, then skip down to the [frontend setup](#frontend-setup) section.
 
-If you’re working on message producers, you can also use precompiled binaries, or you can go a step further and use Docker. All you’ll need is whatever dependencies the particular producer you’re working on has. We currently have producers written in Go, Python, and PHP. If you use Docker, skip ahead to [that section](#Docker); if you use the binaries, you’ll also need to [set up the frontend](#Frontend Setup) in order to see the fruits of your message-producing labor.
+If you’re working on message producers, you can also use precompiled binaries, or you can go a step further and use Docker. All you’ll need is whatever dependencies the particular producer you’re working on has. We currently have producers written in Go, Python, and PHP. If you use Docker, skip ahead to [that section](#docker); if you use the binaries, you’ll also need to [set up the frontend](#frontend-setup) in order to see the fruits of your message-producing labor.
 
 If you're working on semantics or the engine itself, then you’ll have to set up everything, starting with a properly configured local Go environment.
 
@@ -21,7 +21,7 @@ git clone git@github.com:pipeviz/pipeviz $GOPATH/src/github.com/pipeviz/pipeviz
 cd $GOPATH/src/github.com/pipeviz/pipeviz
 ```
 
-Again, since your goal is contributing, you need to add your fork. First fork the repository via Github's UI (if you haven't already), then add it as a remote. 
+Again, since your goal is contributing, you need to add your fork. First fork the repository via Github's UI (if you haven't already), then add it as a remote.
 
 ```
 git remote add mine git@github.com:<your username>/pipeviz
