@@ -2,9 +2,9 @@ Welcome - we're thrilled you're interested in contributing to pipeviz! This part
 
 Hacking on pipeviz does require an understanding how its parts fit together. If you haven't already seen it, or need a refresher, take a peek at the [[architectural overview|System architecture]]. The architecture is important, because depending on which area you want to work on - message producers, semantics/daemon, or visualizations - your setup needs and workflow will vary.
 
-If you're working on visualizations, you can avoid setting up Go entirely by using [[precompiled pipeviz binaries|https://github.com/pipeviz/pipeviz/releases]] - just grab the latest. Put those three binaries (`pipeviz`, `pvutil`, `pvproxy`) somewhere handy, then skip down to the [frontend setup](#frontend-setup) section.
+If you're working on visualizations, you can avoid setting up Go entirely by using [[precompiled pipeviz binaries|https://github.com/pipeviz/pipeviz/releases]]: grab the latest. Put those three binaries (`pipeviz`, `pvutil`, `pvproxy`) somewhere handy, then skip down to the [front end setup](#frontend-setup) section.
 
-If you’re working on message producers, you can also use precompiled binaries, or you can go a step further and use Docker. All you’ll need is whatever dependencies the particular producer you’re working on has. We currently have producers written in Go, Python, and PHP. If you plan to use Docker, skip ahead to [that section](#docker); if you’re using the binaries, you’ll also need to [set up the frontend](#frontend-setup) in order to see the fruits of your message-producing labor.
+If you’re working on message producers, you can also use precompiled binaries, or you can go a step further and use Docker. All you’ll need is whatever dependencies the particular producer you’re working on has. We currently have producers written in Go, Python, and PHP. If you plan to use Docker, skip ahead to [that section](#docker); if you’re using the binaries, you’ll also need to [set up the front end](#frontend-setup) in order to see the fruits of your message-producing labor.
 
 If you're working on semantics or the engine itself, then you’ll have to set up everything, starting with a properly configured local Go environment.
 
@@ -38,16 +38,16 @@ make install
 
 This will install three binaries into `$GOPATH/bin`: `pipeviz`, `pvutil`, and `pvproxy`. Each provides help output, accessible by passing the `--help` flag. Whenever you change Go files (or a schema file that’s used to generate Go code), running `make install` will rebuild and reinstall all three.
 
-## Frontend Setup
+## Front End Setup
 
-To set up the frontend webapp, clone the repository:
+To set up the front end webapp, clone the repository:
 ```
 git clone git@github.com:pipeviz/webapp
 ```
 
 If you’re not hacking on visualizations, you’re done. If you are, you should run `npm install` from the root to gather dependencies, and then optionally `npm run build-dev` to set up browserify to automatically regenerate bundles on any filesystem changes.
 
-Note that this setup is uncomplicated right now because the pipeviz daemon still acts as the httpd to serve the frontend app. We plan to break that coupling soon, at which point frontend setup will likely entail running a node.js server.
+Note that this setup is uncomplicated right now because the pipeviz daemon still acts as the httpd to serve the front end app. We plan to break that coupling soon, at which point front end setup will likely entail running a node.js server.
 
 ## Running Pipeviz
 
@@ -66,7 +66,7 @@ pipeviz --webapp-dir=/path/to/webapp/public --data-dir=/path/to/datadir
 ```
 
 
-The `mlog.bolt` file is the persistent store containing all messages received, in order. If you kill and restart the daemon, it will reread the messages stored in this file and return to the state it was in before you killed it. To clear the log, simply kill the daemon and `rm mlog.bolt`. 
+The `mlog.bolt` file is the persistent store containing all messages received, in order. If you kill and restart the daemon, it will reread the messages stored in this file and return to the state it was in before you killed it. To clear the log, kill the daemon and `rm mlog.bolt`. 
 
 If your development workflow has no need of persistence, you can instruct pipeviz to write the mlog to volatile memory instead:
 
