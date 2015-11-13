@@ -76,8 +76,14 @@ pipeviz --webapp-dir=/path/to/webapp/public --mlog-storage=memory
 
 ### Docker
 
-We maintain both a Debian and a Fedora Docker image on [Docker Hub](https://hub.docker.com/r/pipeviz/pipeviz).  Unless you're working on a platform-specific message producer, there's no compelling reason to choose one over another.
+We maintain both a Debian and a Fedora Docker image on [Docker Hub](https://hub.docker.com/r/pipeviz/pipeviz). Documentation for getting those containers up and running are kept there. Unless you're working on a platform-specific message producer, there's no compelling reason to choose one distribution over another (though it makes no difference to the daemon what platform it’s running on).
 
 To set up Docker, see the [Get Started](https://docs.docker.com/mac/started/) link on https://docs.docker.com. Be sure to choose the directions for your operating system.
 
-## Sending Messages
+
+### Next Steps
+
+Whether you’re running a self-compiled or downloaded binary, or are running through Docker, once your daemon is up and running, point your browser to http://localhost:8008 (by default), and you’re done with setup!
+
+Next up: getting data into the system by [[sending some messages|Working with Messages]].
+
