@@ -38,7 +38,7 @@ make install
 
 This will install three binaries into `$GOPATH/bin`: `pipeviz`, `pvutil`, and `pvproxy`. Each provides help output, accessible by passing the `--help` flag. Whenever you change Go files (or a schema file that’s used to generate Go code), running `make install` will rebuild and reinstall all three.
 
-## Front End Setup
+## Front end setup
 
 To set up the front end webapp, clone the repository:
 ```
