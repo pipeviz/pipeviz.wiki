@@ -3,6 +3,6 @@
 - [Working with messages](Working with messages)
 
 ### Architecture
-- [Design Program](Design Program)
+- [Design program](Design Program)
 - [System architecture](System architecture)
-
+- [Pipeviz vs. other systems](Pipeviz-vs-Others)
