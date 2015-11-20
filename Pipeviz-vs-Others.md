@@ -17,7 +17,7 @@ Oftentimes, events logged by a system may describe some kind of state. For examp
 
 > Package X was installed at version Y on machine Z.
 
-That this is an event is clear from the structure of the sentence: the verb is “install”, which is [telic](https://en.wikipedia.org/wiki/Telicity) (an action with a definite end), and we presume the installation to be complete. Contrast this with a state-oriented description of the same information:
+It’s clear from the sentence structure that this is an event: the verb is “install”, and its tense and aspect indicate the installation is complete. Contrast this with a state-oriented description of the same information:
 
 > There is a package X at version Y on machine Z.
 
