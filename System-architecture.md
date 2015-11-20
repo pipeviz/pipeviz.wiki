@@ -1,4 +1,4 @@
-The pipeviz ecosystem ecosystem has three major areas (Four, actually, though it looks like three right now):
+A functioning pipeviz setup has can be divided into three major areas (Four, actually, though it looks like three right now):
 
 * Message Producers
 * Daemon (and Semantics)
