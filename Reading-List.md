@@ -5,6 +5,12 @@ Bossavit, Laurent. _[The Leprechauns of Software Engineering](https://leanpub.co
 
 A look at anecdotes in software engineering that have become entrenched, presented as "facts" supported by research. 
 
+<a href="http://www.amazon.com/The-Checklist-Manifesto-Things-Right/dp/0312430000/ref=cm_cr_pr_product_top?ie=UTF8"><img src="http://ecx.images-amazon.com/images/I/71CwWiCJhuL.jpg" width="50" align="left"></a>
+Gawande, Atul. _[The Checklist Manifesto](http://www.amazon.com/The-Checklist-Manifesto-Things-Right/dp/0312430000/ref=cm_cr_pr_product_top?ie=UTF8)._ 2011
+
+While the essentials of the book can be covered in [a short article](http://www.newyorker.com/magazine/2007/12/10/the-checklist), there are some added subtleties that made it worth a read. At its most basic: in complex spaces, well-made checklists ensure you don't miss the stupid stuff, and augmented by a list to ensure the right people talk at the right times, projects can benefit from some simple methodical double-checking.
+
+
 <a href="https://en.wikipedia.org/wiki/Naming_and_Necessity"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Naming_and_Necessity.jpg/220px-Naming_and_Necessity.jpg" width="50" align="left"></a>
 Kripke, Saul. _[Naming and Necessity](https://en.wikipedia.org/wiki/Naming_and_Necessity)._ 1980
 
