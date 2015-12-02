@@ -11,7 +11,9 @@ If you're working on semantics or the engine itself, then you’ll have to set u
 ## Go Setup
 
 ### Go and pipeviz environment
-Setting up Go is pretty straightforward for most environments. Our only requirement is Go version >=1.5; all other dependencies will be grabbed automatically by the `make` process. [These instructions](http://www.golangbootcamp.com/book/get_setup) should get your Go environment up and running. Make sure to set `$GOPATH` and add `$GOPATH/bin` to your `$PATH`, as it recommends!
+Setting up Go is pretty straightforward for most environments. We require Go version >=1.5; almost all other dependencies will be grabbed automatically by the `make` process. [These instructions](http://www.golangbootcamp.com/book/get_setup) should get your Go environment up and running. Make sure to set `$GOPATH` and add `$GOPATH/bin` to your `$PATH`, as it recommends!
+
+The only other requirement now is to [install glide](https://github.com/Masterminds/glide#instal://github.com/Masterminds/glide#install), the Go package manager pipeviz uses. You’ll also need to set `$GO15VENDOREXPERIMENT=1` for `glide` to work correctly.
 
 With Go in place, the next step is to download and install pipeviz. Because your goal is to contribute to pipeviz, we're going to avoid the typical way of getting a Go project (`go get github.com/pipeviz/pipeviz`) as that will clone over HTTPS, and you probably want to use SSH. Here's what to do instead:
 
@@ -33,7 +35,7 @@ Go's build system requires alignment between import statements and directory str
 We're now ready to install pipeviz. From the root of the repository, run:
 
 ```
-make install
+make && make install
 ```
 
 This will install three binaries into `$GOPATH/bin`: `pipeviz`, `pvutil`, and `pvproxy`. Each provides help output, accessible by passing the `--help` flag. Whenever you change Go files (or a schema file that’s used to generate Go code), running `make install` will rebuild and reinstall all three.
