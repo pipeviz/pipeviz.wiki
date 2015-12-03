@@ -31,7 +31,7 @@ The semantic layer defines a few things:
 * How these data are reconciled and integrated with what’s already known
 * How these data are exposed for querying by the frontend
 
-Basically, semantics are micro-schemas with attached logic, similar to what some might call a ‘model’.
+Basically, semantics are micro-schemas with attached logic - similar to a [Model](https://en.wikipedia.org/wiki/Domain_model).
 
 The details of storage and processing don’t matter much more than the internals of any other database, but the following are good to keep in mind:
 
