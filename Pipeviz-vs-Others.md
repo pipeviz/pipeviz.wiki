@@ -9,7 +9,7 @@ If you look at pipeviz from the input (message producer) end, the comparison it 
 * **Atomicity**: Both logging and pipeviz messages are standalone bundles of information. The expectation is that the system receiving the messages makes sense of them by looking at the sum total of messages.
 * **Context-free**: Both logging and pipeviz messages are sent with only information available on-hand, without regard for the state of the recipient.
 
-What makes all the difference, however, is that logging has no guaranteed structure and is most typically used to report events. Pipeviz have a semi-guaranteed message structure, and deal exclusively with states.
+What makes all the difference, however, is that logging has no guaranteed structure and is most typically used to report events. Pipeviz messages have a semi-guaranteed structure, and deal exclusively with states.
 
 Events are quite different from states. Events are a perspective on something happening at a moment in time, with no intrinsic guarantee as to their lifetime. States, however, do have lifetimes; they exist, and we assume they continue to exist in the same state until we find out otherwise.
 
