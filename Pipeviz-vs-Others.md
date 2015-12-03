@@ -7,7 +7,7 @@ If you look at pipeviz from the input (message producer) end, the comparison it 
 * **Source**: Running processes will emit log data as things happen during normal (or abnormal) execution. Pipeviz messages may, and often should, be emitted in the same way.
 * **Timing**: Both logging and pipeviz messages are typically sent immediately after something notable has happened.
 * **Atomicity**: Both logging and pipeviz messages are standalone bundles of information. The expectation is that the system receiving the messages makes sense of them by looking at the sum total of messages.
-* **Context-free**: Both logging and pipeviz messages are sent with only information available on-hand, without regard for the state of the recipient. The only exception for pipeviz is doing occasional cleanup.
+* **Context-free**: Both logging and pipeviz messages are sent with only information available on-hand, without regard for the state of the recipient.
 
 What makes all the difference, however, is that logging has no guaranteed structure and is most typically used to report events. Pipeviz have a semi-guaranteed messages structure, and deal exclusively with states.
 
