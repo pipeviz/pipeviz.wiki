@@ -23,7 +23,7 @@ It’s clear from the sentence structure that this is an event: the verb is “i
 
 The focus is no longer on an event that brought about some state. Rather, it is entirely on the existence of the state itself (the verb is “to be”). The difference is subtle, but has far-reaching implications.
 
-In one sense, the stative expression is simpler: the concept of ‘installation’ is gone, and with it the implicit partitioning of time into “before,” “during,” and “after” the installation action. The partition collapses to binary: either the package exists on the machine, or it doesn’t. Fewer concepts and time partitions certainly does make things simpler.
+In one sense, the stative expression is simpler: the concept of ‘installation’ is gone, and with it the implicit partitioning of time into “before,” “during,” and “after” the installation action. The partition becomes binary: either the package exists on the machine, or it doesn’t. Fewer concepts and time partitions certainly does make things simpler.
 
 In another sense, though, the stative expression is more complex because it shifts focus to a harder class of question. With the event, existence of ‘package X’ and ‘machine Z’ tend to just be assumed - after all, how could the event have happened without them? Thus, we don’t worry too much about these things. But when existence is brought front and center, questions immediately arise: *“how long has it existed?”*, *“how does its existence relate to the existence of other things?”*, and *“what does its existence in pipeviz mean about the existence of a real thing in the world?”*, for example.
 
