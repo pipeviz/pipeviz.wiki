@@ -1,4 +1,4 @@
-Pipeviz is a bit different from most other tools in common usage by today’s software engineers. We’ve compiled some comparisons to other, more familiar types of systems to make it easier to wrap your head around pipeviz.
+Pipeviz is a bit different from most other tools in common usage by today’s software engineers. It's a class of [expert system](https://en.wikipedia.org/wiki/Expert_system). We’ve compiled some comparisons to other, more familiar types of systems to make it easier to wrap your head around pipeviz. Note that pipeviz is generally intended to *complement* what's described here, not *replace* it. 
 
 ### Logging vs. pipeviz (Events vs. States)
 
@@ -27,7 +27,7 @@ In one sense, the stative expression is simpler: the concept of ‘installation�
 
 In another sense, though, the stative expression is more complex because it shifts focus to a harder class of question. With the event, existence of ‘package X’ and ‘machine Z’ tend to just be assumed - after all, how could the event have happened without them? Thus, we don’t worry too much about these things. But when existence is brought front and center, questions immediately arise: *“how long has it existed?”*, *“how does its existence relate to the existence of other things?”*, and *“what does its existence in pipeviz mean about the existence of a real thing in the world?”*, for example.
 
-These questions are harder, but they must be confronted in order for logical inference to make any sense. And logical inference is *what pipeviz is all about*: logical combining a bunch of tiny pieces of information about particular states into the larger picture of what is happening in your infrastructure as a whole. This may sound familiar; yes, it’s mostly correct to classify pipeviz as an [expert system](https://en.wikipedia.org/wiki/Expert_system).
+These questions are harder. But often enough, answering them is work we have to do anyway when analyzing logs, so it's worth pursuing them. It also lets us get directly at the meaty stuff that pipeviz is really all about: drawing inferences about **relationships between states**.
 
 ### Time series vs. pipeviz (Identity and Idempotence)
 
