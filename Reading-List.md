@@ -16,3 +16,7 @@ Kripke, Saul. _[Naming and Necessity](https://en.wikipedia.org/wiki/Naming_and_N
 
 Deals with the debates of proper nouns in the philosophy of language, and of interest to us in understanding
 philosophically how to identify an instance of an environment within pipeviz.
+
+[How to Build Static Checking Systems Using Orders of Magnitude Less Code](http://web.stanford.edu/~mlfbrown/paper.pdf)
+
+The notion of 'microgrammars' and targeted checking within a larger, more complex system may have analogues to the way pipeviz' semantics combine. 
