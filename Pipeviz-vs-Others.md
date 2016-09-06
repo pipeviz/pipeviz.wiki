@@ -25,11 +25,24 @@ The focus is no longer on an event that brought about some state. Rather, it is 
 
 In one sense, the stative expression is simpler: the concept of ‘installation’ is gone, and with it the implicit partitioning of time into “before,” “during,” and “after” the installation action. The partition becomes binary: either the package exists on the machine, or it doesn’t. Fewer concepts and time partitions certainly does make things simpler.
 
-In another sense, though, the stative expression is more complex because it shifts focus to a harder class of question. With the event, existence of ‘package X’ and ‘machine Z’ tend to just be assumed - after all, how could the event have happened without them? Thus, we don’t worry too much about these things. But when existence is brought front and center, questions immediately arise: *“how long has it existed?”*, *“how does its existence relate to the existence of other things?”*, and *“what does its existence in pipeviz mean about the existence of a real thing in the world?”*, for example.
+In another sense, though, the stative expression is more complex because it shifts focus to a harder class of question. With the event, existence of ‘package X’ and ‘machine Z’ tend to just be assumed - after all, how could the event have happened without them? Thus, we don’t worry too much about these things. But when existence is brought front and center, questions immediately arise. For example:
+
+* *how long has it existed?*
+* *how does its existence relate to the existence of other things?*
+* *what does its existence in pipeviz mean about the existence of a real thing in the world?*
 
 These questions are harder. But often enough, answering them is work we have to do anyway when analyzing logs, so it's worth pursuing them. It also lets us get directly at the meaty stuff that pipeviz is really all about: drawing inferences about **relationships between states**.
 
 ### Time series vs. pipeviz (Identity and Idempotence)
 
+There's a lot of similarity between pipeviz and time series systems. Both are state-oriented. Both make time a first-class concept. Both try to build up a picture of a complex world from small, fragmentary input.
+
+But they differ in at least one crucial respect: the main goal of a time series system is to capture **individual** states. This is based on an implicit assumption that it's either difficult or just unhelpful to measure the state precisely. In such cases, the best approach is clear: take many measurements, and use statistical techniques to approximate the state **over time**. Time series can store discrete, accurate measurements, of course, but the architecture of time series (columnar, time slabs, a notion of granularity, etc.) is optimized for high-volume writes and predictable bulk read patterns.
+
+Pipeviz, on the other hand, deals with all its inputs as parts of a **whole**. There is no (native) notion of an approximate measurement, and pipeviz does not structure data in a way that's friendly to large-scale statistical analysis.
+
+...(finish me, Boyer!)
+
+Time series databases are great. They're designed to deal with the  allow you to deal with approximations and uncertainty in states over time. 
 
 ### REST/HATEOAS vs. pipeviz (Declaration vs Manipulation)
